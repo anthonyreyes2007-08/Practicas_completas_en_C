@@ -23,7 +23,7 @@ int min_max(int *a, int *b, int *minOut, int *maxOut){
         return 0;
     }
 
-    if(a > b){
+    if(a < b){
         *maxOut = *a;
         *minOut = *b;
     }
